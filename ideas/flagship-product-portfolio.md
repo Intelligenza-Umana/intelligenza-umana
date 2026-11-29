@@ -23,7 +23,7 @@ GitHub repositories are independent; category catalogs, repository topics, organ
 
 ## Product idea inventory
 
-All names below are provisional; naming availability, competing offerings, demand and commercial feasibility have not been verified. Except for the existing exploratory Assurance repository, these are ideas, not active projects.
+All names below are provisional; naming availability, competing offerings, demand and commercial feasibility have not been verified. Assurance, SIGNAL and AEGIS now have public repositories; all three are in exploration, not released products. The remaining concepts are uncommitted ideas. SIGNAL is the first proposed focus; AEGIS can progress through community review.
 
 | Working name | Problem / proposed product | Initial vertical slice |
 |---|---|---|
@@ -65,6 +65,6 @@ Keep the existing flat repository organization and improve only website/category
 
 ## Revisit criteria and promotion
 
-The founder expressed interest in eventually pursuing the whole portfolio and exploring two additional product repositories beyond Assurance. No two have been selected or authorized for creation in this capture; the current request is to save the ideas only. Revisit when a concrete user/problem, representative examples, an achievable initial slice, responsible maintainer/reviewer capacity and plausible verification plan exist. Validate alternatives and market demand before commercial claims.
+The founder expressed interest in eventually pursuing the whole portfolio and exploring two additional product repositories beyond Assurance. Subsequently, the founder selected SIGNAL and AEGIS, created their repositories, and approved documentation-first initialization on 2026-11-29. See [SIGNAL bootstrap PR](https://github.com/Intelligenza-Umana/iu-signal/pull/1) and [AEGIS bootstrap PR](https://github.com/Intelligenza-Umana/iu-aegis/pull/1). Detailed requirements and architecture remain open. Revisit when a concrete user/problem, representative examples, an achievable initial slice, responsible maintainer/reviewer capacity and plausible verification plan exist. Validate alternatives and market demand before commercial claims.
 
-If promoted, create a separate RFC and explicitly approve repository creation under existing onboarding rules; identify ownership, scope, limitations, success criteria, contribution paths and first demonstrable milestone. Verify actual operation, including failure and rejection paths, before describing a product as working. Keep the existing Assurance experiment independent and coordinate with Skill Validator. No deadlines, repository creations, topic changes, issue creation, policy changes or implementation decisions are made by this record.
+If promoted, create a separate RFC and explicitly approve repository creation under existing onboarding rules; identify ownership, scope, limitations, success criteria, contribution paths and first demonstrable milestone. Verify actual operation, including failure and rejection paths, before describing a product as working. Keep the existing Assurance experiment independent and coordinate with Skill Validator. The remaining product ideas require separate approval. This record creates no deadlines, policy changes or implementation decisions.
