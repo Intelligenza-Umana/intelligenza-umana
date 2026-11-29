@@ -1,6 +1,6 @@
 # Project registry
 
-The [Intelligenza Umana organization repository catalog](https://github.com/Intelligenza-Umana?tab=repositories) is the live source for repository names, ownership and visibility. The [public website](https://intelligenza-umana-web.vercel.app/) provides an additional discovery interface. This document intentionally does not duplicate the changing project list.
+The [Intelligenza Umana organization repository catalog](https://github.com/Intelligenza-Umana?tab=repositories) is the live source for repository names, ownership and visibility. The [public website](https://intelligenza-umana-web.vercel.app/) provides an additional discovery interface. This document intentionally does not duplicate the changing project list. For flagship projects, the `iu-products` repository topic supports category discovery; project-local READMEs remain authoritative for scope and maturity. Repository creation does not establish a working or released product.
 
 ## Verify a project
 
