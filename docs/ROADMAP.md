@@ -3,9 +3,9 @@
 - Extensions: verify installation, tests, licenses, English documentation and releases for applicable projects.
 - Open-source readiness: CONTRIBUTING, conduct, SECURITY, PR criteria, CI and issues; maintain the GitHub organization and verify access.
 - Research: real problems, alternatives, gaps, RFCs and verifiable prototypes.
-- Flagship: scope reproducible AI-agent assurance experiments and enable modular contributions.
+- Flagship: continue reproducible AI-agent assurance exploration. SIGNAL and AEGIS have been created as public documentation-stage projects; review bootstrap PRs and agree requirements before implementation. SIGNAL is the initial functional-analysis focus. No architecture, delivery dates or release commitments are implied.
 - Community: gradual collaboration based on interest and maintenance capacity.
-- Web: catalog, documentation, releases and contributions.
+- Web: categorized repository catalog, documentation, releases and contributions; category UI PR #28 merged, production verification pending.
 No artificial deadlines or social media obligations. Editorial strategy retired; history remains in Git.
 
 Uncommitted proposals and deferred ideas are recorded separately in [Future ideas](../ideas/README.md). Inclusion does not create a roadmap commitment.
