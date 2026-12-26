@@ -47,3 +47,7 @@ Added an optional "Discord user ID (optional)" section to the public membership 
 ## 2026-11-28 — Foundation 0.3.0
 
 The owner approved the Community & Governance milestone. README, changelog and governance versioning policy updated. Previous community alignment changes were merged; outdated conflicting PRs were closed as superseded and the incompatible Model Router rename remains a draft. No runtime, license, permission or deployment changes are part of this version bump. Foundation documentation release is distinct from a GitHub Release/tag; publication must be independently confirmed. Next: validate the contribution and membership procedures in practice, maintain project-local evidence and avoid premature platform automation.
+
+## 2026-12-26 — Contributor glossary remaining terms
+
+Issue #17 remained open after PR #30 merged the contributor glossary and the documentation-map link. The glossary already defined foundation, project, source-of-truth and handoff terms, but not the remaining issue examples: skill, MCP, fixture, static validation and runtime evidence. Those five definitions were added in `docs/CONTRIBUTOR_GLOSSARY.md`, with links to CONTRIBUTING, the engineering standard and Goals. Documentation map, sources of truth, registry, roadmap and decisions were checked and left unchanged. Documentation-only change; no runtime tests apply. Existing open documentation PRs may require reconciliation of this handoff. Next: maintainer review of the glossary completion pull request.
