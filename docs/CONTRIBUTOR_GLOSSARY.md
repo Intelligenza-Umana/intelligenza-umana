@@ -41,3 +41,25 @@ Engineering work in which the author understands and reviews the changed behavio
 **Handoff**  
 
 A record of project state, verified findings, changed or unchanged sources, discrepancies, blockers and next steps that helps another contributor continue work accurately.
+
+## Skills, tools and verification
+
+**Skill**  
+
+A packaged set of instructions that an AI agent host can load to perform a defined task. In this ecosystem, skills such as Project Lifecycle Skill live in independent repositories. Skill authors should document inputs, expected outputs, limitations and verification. See [AI-agent skill submissions](../CONTRIBUTING.md#ai-agent-skill-submissions).
+
+**MCP**  
+
+Model Context Protocol: a standard that lets an AI application use external tools and data through a defined interface. Intelligenza Umana includes MCP servers among the tools it aims to publish with licenses, documentation and verification. See [Goals](GOALS.md).
+
+**Fixture**  
+
+A prepared sample used so a check or test can be repeated with the same inputs. Use disposable synthetic fixtures rather than real repositories, credentials or personal data. See the [engineering standard](ENGINEERING_STANDARD.md).
+
+**Static validation**  
+
+Checks performed on files or a package without running the software or skill in its target environment. A static pass is evidence only of those checks; it is not proof that the skill or tool behaves correctly at runtime. See [AI-agent skill submissions](../CONTRIBUTING.md#ai-agent-skill-submissions) and [IU Skill Validator](https://github.com/Intelligenza-Umana/iu-skill-validator).
+
+**Runtime evidence**  
+
+A record of observed behavior after software or a skill is actually exercised in a named environment, such as a specific host and version. It should include the procedure, expected and observed results, and limitations, and it should be reported separately from static validation. See [AI-agent skill submissions](../CONTRIBUTING.md#ai-agent-skill-submissions) and [IU Skill Validator](https://github.com/Intelligenza-Umana/iu-skill-validator).
